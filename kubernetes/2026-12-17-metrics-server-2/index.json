@@ -3,8 +3,7 @@
   "description": "Learn how to monitor your Kubernetes cluster using the Metrics Server",
   "details": {
     "intro": {
-      "text": "intro.md",
-      "courseData": "setup.sh"
+      "text": "intro.md"
     },
     "steps": [
       {
