@@ -9,7 +9,9 @@
     "steps": [
       {
         "title": "Show metrics for nodes in the cluster",
-        "text": "step1.md"
+        "text": "step1.md",
+        "foreground": "foreground.sh",
+        "background": "background.sh"
       },
       {
         "title": "Show metrics for pods in the default namespace",
