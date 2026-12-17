@@ -1,0 +1,30 @@
+{
+  "name": "Monitoring Kubernetes Nodes, Pods and Containers with Metrics Server",
+  "description": "Learn how to monitor your Kubernetes cluster using the Metrics Server",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "courseData": "setup.sh"
+    },
+    "steps": [
+      {
+        "title": "Show metrics for nodes in the cluster",
+        "text": "step1.md"
+      },
+      {
+        "title": "Show metrics for pods in the default namespace",
+        "text": "step2.md"
+      },
+      {
+        "title": "Sort metrics by CPU or Memory",
+        "text": "step3.md"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-2nodes-rapid"
+  }
+}
