@@ -1,7 +1,5 @@
-#!/bin/bash
-
 # Install Metrics Server
-kubectl apply -f https://raw.githubusercontent.com/Mahin556/killercoda-scenarios/refs/heads/main/kubernetes/2026-12-17-metrics-server/metrics-server-components.yaml
+kubectl apply -f https://raw.githubusercontent.com/Mahin556/killercoda-scenarios/refs/heads/main/kubernetes/2026-12-17-metrics-server-2/metrics-server-components.yaml
 
 # Create pods
 kubectl apply -f -<<'EOF'
