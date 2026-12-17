@@ -1,0 +1,38 @@
+{
+  "name": "Monitoring Kubernetes Nodes, Pods and Containers with Metrics Server",
+  "description": "Learn how to monitor your Kubernetes cluster using the Metrics Server",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "courseData": "setup.sh"
+    },
+    "steps": [
+      {
+        "title": "Introduction",
+        "text": "In this lab, you will learn how to monitor your Kubernetes cluster using the Metrics Server. The Metrics Server is a scalable, efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines."
+      },
+      {
+        "title": "Deploy Metrics Server",
+        "text": "In this step, you will deploy the Metrics Server to your Kubernetes cluster."
+      },
+      {
+        "title": "Verify Metrics Server Deployment",
+        "text": "In this step, you will verify that the Metrics Server has been deployed successfully and is running."
+      },
+      {
+        "title": "Access Metrics API",
+        "text": "In this step, you will access the Metrics API to retrieve resource usage metrics for nodes and pods in your cluster."
+      },
+      {
+        "title": "Clean Up",
+        "text": "In this step, you will clean up the resources created during this lab."
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-2nodes"
+  }
+}
