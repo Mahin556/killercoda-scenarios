@@ -4,7 +4,7 @@ You can use the `kubectl top` command to monitor CPU and memory usage for indivi
 
 Run the following command to display resource usage for the `emptydir-simple` Pod, including its individual containers:
 
-````bash
+```bash
 kubectl top pod emptydir-simple --containers
 ```{{exec}}
 
@@ -30,10 +30,8 @@ Complete the following tasks using the `kubectl top` command:
 4. Display CPU and memory usage for the Pod named `emptydir-simple` running in the `default` namespace.
 5. Display CPU and memory usage for each container inside the `pod-hostpath` Pod.
 
-<br>
-<details><summary>Solution</summary>
-<br>
-
+<details>
+<summary>Solution</summary>
 
 ### 1. Verify the available Pods
 
