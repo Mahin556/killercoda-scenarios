@@ -14,7 +14,7 @@ Example output:
 POD               NAME         CPU(cores)   MEMORY(bytes)
 emptydir-simple   container1   0m           0Mi
 emptydir-simple   container2   0m           0Mi
-````
+```
 
 The `--containers` flag displays resource usage for each container within the specified Pod instead of showing only the aggregated Pod-level metrics.
 
