@@ -35,7 +35,7 @@ Complete the following tasks using the `kubectl top` command:
 
 ### 1. Verify the available Pods
 
-````bash
+```bash
 # List Pods in the default namespace
 kubectl get pods
 ```{{exec}}
